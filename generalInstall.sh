@@ -77,6 +77,7 @@ flatpak-install-if-needed() {
 flatpak-install-if-needed com.orama_interactive.Pixelorama
 flatpak-install-if-needed org.localsend.localsend_app
 flatpak-install-if-needed com.github.IsmaelMartinez.teams_for_linux
+flatpak-install-if-needed dev.mufeed.Wordbook
 
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 
