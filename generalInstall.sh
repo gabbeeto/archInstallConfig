@@ -1,6 +1,6 @@
 
-# archinstall
-sudo pacman -S niri waybar fuzzel mako xdg-desktop-portal-gnome alacritty nautilus --noconfirm --needed
+# archinstall and make
+sudo pacman -S niri waybar fuzzel mako xdg-desktop-portal-gnome alacritty nautilus git make --noconfirm --needed
 
 
 sudo pacman -S wl-clipboard  --noconfirm --needed
@@ -39,7 +39,7 @@ sudo pacman -S curl unzip go helix  npm nodejs python-pip python-pipx python fla
 
 
 # dependencies for raylib and raylib
-sudo pacman -S alsa-lib  libx11 libxrandr libxi libxcursor libxinerama libxkbcommon lib32-wayland lib32-libxkbcommon raylib --noconfirm --needed
+sudo pacman -S alsa-lib  libxrandr libxi libxcursor libxinerama libxkbcommon lib32-wayland lib32-libxkbcommon raylib --noconfirm --needed
 
 # dependencies for phonemizer
 sudo pacman -S festival festival-english espeak-ng --noconfirm --needed
@@ -120,3 +120,9 @@ source ~/.bashrc
 
 # remove 'bloat'
 sudo pacman -Rns swaybg swayidle swaylock
+
+# zaread install
+git clone https://github.com/paoloap/zaread ~/zaread
+cd ~/zaread/
+sudo make install
+cd ~/archInstallConfig/
