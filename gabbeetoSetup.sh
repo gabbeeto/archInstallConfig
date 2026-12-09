@@ -19,4 +19,10 @@ mkdir -p ~/private/config
 
 # my private configs
 # git clone git@github.com:gabbeeto/privateConfig.git ~/private/config
-git clone git@github.com:gabbeeto/school.git ~
+ 
+mkdir  ~/school
+git clone git@github.com:gabbeeto/school.git ~/school/
+
+
+mkdir -p  ~/schoolProjects/oralHelp 
+git clone git@github.com:gabbeeto/phonHelp.git ~/schoolProjects/oralHelp/
